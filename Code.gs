@@ -6,7 +6,7 @@ const CC_PALETTE = ['#B35A25','#285DA8','#63805B','#B18D42','#75638E','#397F80',
 const CC_PREF_KEY = 'chapterColors.preferences.v2';
 
 function onOpen(e) {
-  DocumentApp.getUi().createAddonMenu()
+  DocumentApp.getUi().createMenu('Chapter Colors')
     .addItem('Chapter Colors…', 'openChapterColors')
     .addToUi();
 }
